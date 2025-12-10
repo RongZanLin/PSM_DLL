@@ -1,0 +1,6 @@
+E:\CodeWeb\ClassLibrary_W1\ClassLibrary_W1\bin\Debug\ClassLibrary_W1.dll
+E:\CodeWeb\ClassLibrary_W1\ClassLibrary_W1\bin\Debug\ClassLibrary_W1.pdb
+E:\CodeWeb\ClassLibrary_W1\ClassLibrary_W1\obj\Debug\ClassLibrary_W1.csproj.AssemblyReference.cache
+E:\CodeWeb\ClassLibrary_W1\ClassLibrary_W1\obj\Debug\ClassLibrary_W1.csproj.CoreCompileInputs.cache
+E:\CodeWeb\ClassLibrary_W1\ClassLibrary_W1\obj\Debug\ClassLibrary_W1.dll
+E:\CodeWeb\ClassLibrary_W1\ClassLibrary_W1\obj\Debug\ClassLibrary_W1.pdb
